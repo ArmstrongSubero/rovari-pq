@@ -64,19 +64,6 @@ ML-DSA signing repeats a random number of times. The fastest signatures of 20 to
 
 As plain C on the same board, ML-KEM-768 took 4.80, 4.89 and 5.97 ms, and ML-DSA-65 took 15.09 ms for a key pair and 15.15 ms to verify.
 
-## Folders
-
-- examples/pq_bench, ML-KEM and ML-DSA checks and timing
-- examples/pq_acvp, the published NIST cases in nine parts
-- examples/pq_acvts, live NIST tests for ML-KEM and ML-DSA, with the PC script
-- examples/slh_acvts, live NIST tests for SLH-DSA
-- examples/slh_verify, SLH-DSA verify for checking signed firmware
-- examples/slh_bench, SLH-DSA key pair, sign and verify
-- examples/hybrid_verify, the composite signature
-- src, the two Dabao SDK files that hybrid_verify needs
-- prebuilt, UF2 images ready to flash
-- board_logs, console output from the board
-- nist_demo, results from the NIST Demo server
 
 ## Building for the Dabao
 
