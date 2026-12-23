@@ -1,0 +1,76 @@
+{
+ "vsId": 4238666,
+ "algorithm": "SLH-DSA",
+ "mode": "keyGen",
+ "revision": "FIPS205-tr1",
+ "isSample": false,
+ "testGroups": [
+  {
+   "tgId": 1,
+   "testType": "AFT",
+   "parameterSet": "SLH-DSA-SHA2-128f",
+   "tests": [
+    {
+     "tcId": 1,
+     "skSeed": "488C54B35BAADDB0BF1429588D573E5C",
+     "skPrf": "2CA51FFA30C50F01A2A494F87724B093",
+     "pkSeed": "FBB4D1AF3BB5F8997A348D4714C7AA97"
+    },
+    {
+     "tcId": 2,
+     "skSeed": "2D990C1C108540D19BA23360DD5A6F0E",
+     "skPrf": "DDC00EECC474EAAB307DAA464C39ADA0",
+     "pkSeed": "CB164D2C2E4E4413C757A7D7D838B374"
+    },
+    {
+     "tcId": 3,
+     "skSeed": "0C18A681FE44351260195712DABC603A",
+     "skPrf": "97DB16490AA206E5DE2780A85121B01D",
+     "pkSeed": "9B7C4FFD9149652469269B596507D3E4"
+    },
+    {
+     "tcId": 4,
+     "skSeed": "69F65AB9C2786DFA412AD7E02D2B92FF",
+     "skPrf": "A9F9A7237527B29F8F20FF2B9DE2F77B",
+     "pkSeed": "D1321B043228BFF375079CA1C0DBA4BE"
+    },
+    {
+     "tcId": 5,
+     "skSeed": "25C1F3586E69C41E78EA9E0B79C040B1",
+     "skPrf": "52E0E730BA53009D2661DD052BDFBA93",
+     "pkSeed": "81360CB914F4630708BE02B21A757249"
+    },
+    {
+     "tcId": 6,
+     "skSeed": "E7FF8C202CFD5762CC67E3794926F069",
+     "skPrf": "DD4D2383DE941BB64D0FCE129172EA48",
+     "pkSeed": "CCFF14086B08051CD9D76DA945BDEE7C"
+    },
+    {
+     "tcId": 7,
+     "skSeed": "390EEE95A24B2879276C5C9EF5FDE79B",
+     "skPrf": "E0DD17A98F34FCA672F26C33870BBB64",
+     "pkSeed": "2B5E5387BD3109A37BE861E3756BEA1F"
+    },
+    {
+     "tcId": 8,
+     "skSeed": "595CE038DEB5E3C75AB02DD9ED7970DC",
+     "skPrf": "2523C3DC827DBB30928372C2F7C86B94",
+     "pkSeed": "18F9930D304C14000032CA85F9256067"
+    },
+    {
+     "tcId": 9,
+     "skSeed": "C349B8E0DEBFBA2E4465EA65B730A267",
+     "skPrf": "95EBC6E5AFB883E05D4926A2572151C7",
+     "pkSeed": "E8F1432199C2A7672B080894F328CB38"
+    },
+    {
+     "tcId": 10,
+     "skSeed": "13B350AA414A9CCEF11C821456C6FC1F",
+     "skPrf": "371F0E17F90BE593545E129AFD7364A7",
+     "pkSeed": "30D0D04658E024B72591976C65B6800D"
+    }
+   ]
+  }
+ ]
+}

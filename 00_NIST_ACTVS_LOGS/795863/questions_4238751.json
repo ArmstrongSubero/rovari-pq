@@ -1,0 +1,76 @@
+{
+ "vsId": 4238751,
+ "algorithm": "SLH-DSA",
+ "mode": "keyGen",
+ "revision": "FIPS205-tr1",
+ "isSample": false,
+ "testGroups": [
+  {
+   "tgId": 1,
+   "testType": "AFT",
+   "parameterSet": "SLH-DSA-SHA2-128s",
+   "tests": [
+    {
+     "tcId": 1,
+     "skSeed": "F228F36E738FF06C84001D2252BFA652",
+     "skPrf": "E0CCB9BE4F88F68CF5D34484341EA99F",
+     "pkSeed": "9A7B62B6E5000D3081C787CC0E4C86EB"
+    },
+    {
+     "tcId": 2,
+     "skSeed": "64E8A21116DFC84F323AD629D33BFC6C",
+     "skPrf": "4E598F0AB4A69A8D3B082E2B9152FEA5",
+     "pkSeed": "2FC9C82BF7696CD1412422966030AD66"
+    },
+    {
+     "tcId": 3,
+     "skSeed": "F1F038C77F8C05B5BCC8E49EA3252783",
+     "skPrf": "B9E28C418CF072A199783E0FE113DA2C",
+     "pkSeed": "F78A02C2D3371097418FDEF19AAFF8C0"
+    },
+    {
+     "tcId": 4,
+     "skSeed": "16EA7EDE52854F5052284FF3B266C87B",
+     "skPrf": "37D6613860D41ACDC7D9909761A6ACFD",
+     "pkSeed": "76A6D0BF01997629A83707BA87679B33"
+    },
+    {
+     "tcId": 5,
+     "skSeed": "DF506393251CD2F3B4C24B2568CC7D80",
+     "skPrf": "05511CBBCA37C7DCD5F87E5F126C0456",
+     "pkSeed": "A291FFD217F291E2215F05BABE65E982"
+    },
+    {
+     "tcId": 6,
+     "skSeed": "DF8A146B4A1B730CB152FD40F547502D",
+     "skPrf": "0CE0419E9E3744A8BF065DE1A1722F36",
+     "pkSeed": "389798C09C6A3A9A3FAF247559F248D6"
+    },
+    {
+     "tcId": 7,
+     "skSeed": "BDD4D8F9F3F9939854D2C945A5EF3450",
+     "skPrf": "E1D25DE21C3D2DF129D8D1EF70DC66A3",
+     "pkSeed": "8EAA572FEEE46E6CC7A1982C6D882BA6"
+    },
+    {
+     "tcId": 8,
+     "skSeed": "259BA3CB23B9881F8DE9E1283DE69B43",
+     "skPrf": "BFA4B84D8D1E4EE713EEF9B673E59348",
+     "pkSeed": "B8C55477FE4C61FF3E3ECC18B5142B81"
+    },
+    {
+     "tcId": 9,
+     "skSeed": "1D0BB1AC44C62FC8DAC81C5E3D209801",
+     "skPrf": "F561DC007FD1D9CA5BE9F6701738591B",
+     "pkSeed": "B73E3EC757353513F0C16AC3D0A78BF4"
+    },
+    {
+     "tcId": 10,
+     "skSeed": "B0CC44CD91BBF67119BA38083A8902FE",
+     "skPrf": "26F16659DD3D1B3DD54530296C0BFC25",
+     "pkSeed": "CD2370099B0BD74E049F1E4FD0B801C6"
+    }
+   ]
+  }
+ ]
+}

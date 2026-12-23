@@ -1,0 +1,19 @@
+{
+ "session": "795829",
+ "url": "/acvp/v1/testSessions/795829",
+ "set": "ML-KEM-512",
+ "mode": "encapDecap",
+ "revision": "FIPS203-tr1",
+ "server": "https://demo.acvts.nist.gov",
+ "sample": false,
+ "board": "pq_acvts 1 keccak asm sce on ntt asm bio on opt 3 mhz 349",
+ "vectorSets": [
+  "/acvp/v1/testSessions/795829/vectorSets/4238654"
+ ],
+ "sent": [
+  "4238654"
+ ],
+ "passed": true,
+ "started": "2026-12-22 22:55:47 UTC",
+ "marked": "2026-12-22 22:58:11 UTC"
+}

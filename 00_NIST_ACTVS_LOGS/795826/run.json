@@ -1,0 +1,19 @@
+{
+ "session": "795826",
+ "url": "/acvp/v1/testSessions/795826",
+ "set": "ML-KEM-768",
+ "mode": "keyGen",
+ "revision": "FIPS203",
+ "server": "https://demo.acvts.nist.gov",
+ "sample": false,
+ "board": "pq_acvts 1 keccak asm sce on ntt asm bio on opt 3 mhz 349",
+ "vectorSets": [
+  "/acvp/v1/testSessions/795826/vectorSets/4238651"
+ ],
+ "sent": [
+  "4238651"
+ ],
+ "passed": true,
+ "started": "2026-12-22 22:47:41 UTC",
+ "marked": "2026-12-22 22:49:12 UTC"
+}

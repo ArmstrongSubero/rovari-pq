@@ -1,0 +1,19 @@
+{
+ "session": "795833",
+ "url": "/acvp/v1/testSessions/795833",
+ "set": "ML-DSA-65",
+ "mode": "sigVer",
+ "revision": "FIPS204",
+ "server": "https://demo.acvts.nist.gov",
+ "sample": false,
+ "board": "pq_acvts 1 keccak asm sce on ntt asm bio on opt 3 mhz 349",
+ "vectorSets": [
+  "/acvp/v1/testSessions/795833/vectorSets/4238658"
+ ],
+ "sent": [
+  "4238658"
+ ],
+ "passed": true,
+ "started": "2026-12-22 23:08:41 UTC",
+ "marked": "2026-12-22 23:12:27 UTC"
+}

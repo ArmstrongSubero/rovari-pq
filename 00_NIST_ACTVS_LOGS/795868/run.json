@@ -1,0 +1,19 @@
+{
+ "session": "795868",
+ "url": "/acvp/v1/testSessions/795868",
+ "set": "SLH-DSA-SHA2-128s",
+ "mode": "sigVer",
+ "revision": "FIPS205-tr1",
+ "server": "https://demo.acvts.nist.gov",
+ "sample": false,
+ "board": "slh_acvts 1 sha256 asm sce on lanes on bio on opt 3 mhz 349",
+ "vectorSets": [
+  "/acvp/v1/testSessions/795868/vectorSets/4238775"
+ ],
+ "sent": [
+  "4238775"
+ ],
+ "passed": true,
+ "started": "2026-12-23 00:23:49 UTC",
+ "marked": "2026-12-23 00:26:39 UTC"
+}

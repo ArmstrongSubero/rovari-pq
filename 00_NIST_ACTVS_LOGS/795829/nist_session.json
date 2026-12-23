@@ -1,0 +1,11 @@
+{
+ "url": "/acvp/v1/testSessions/795829",
+ "createdOn": "2026-12-22T22:55:47Z",
+ "expiresOn": "2027-01-21T22:55:47Z",
+ "vectorSetUrls": [
+  "/acvp/v1/testSessions/795829/vectorSets/4238654"
+ ],
+ "publishable": true,
+ "passed": false,
+ "isSample": false
+}
